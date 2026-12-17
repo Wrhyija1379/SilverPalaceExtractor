@@ -1,0 +1,35 @@
+{
+  "state": {
+    "ready": true,
+    "error": null,
+    "char": "Skink",
+    "part": -1,
+    "src": "composites/Skink.glb"
+  },
+  "active": "✦ 全貌预览 预览合成 · 4 部件",
+  "parts": [
+    "✦ 全貌预览 预览合成 · 4 部件",
+    "Body01 角色",
+    "Face01 角色",
+    "Hair01 角色",
+    "Hat01 角色",
+    "Dart01 武器",
+    "Chipcards01 武器",
+    "Dart02 武器"
+  ],
+  "facts": "4 个预览部件 89,154 顶点 124,293 三角面 36.8 MB",
+  "fullname": "Skink · 全貌预览（预览合成）",
+  "url": "?c=Skink",
+  "afterBody": {
+    "state": {
+      "ready": true,
+      "error": null,
+      "char": "Skink",
+      "part": 0,
+      "src": "../output/Skink/meshes/SK_SkinkDefault_C_Body01.glb"
+    },
+    "url": "?c=Skink&p=0",
+    "active": "Body01 角色"
+  },
+  "errors": []
+}

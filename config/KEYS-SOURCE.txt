@@ -1,0 +1,14 @@
+keys.json — Silver Palace (UE 5.4) AES keys for interoperability / personal research.
+
+Source : https://github.com/formagGinoo/silverpalace-keys
+File   : global/keys.json (cn/keys.json is identical, sha256 below)
+Fetched: 2026-12-17
+Format : FModel dynamic-key endpoint JSON: {"mainKey": "0x…", "dynamicKeys":[{"guid":"…","key":"0x…"}, …]}
+Note   : the key repo README says it targets game build 1.0.1.3 (2026-12-15).
+         Locally verified 2026-12-17 on launcher 1.2.8.2416 / Version.txt 1.0.0.31:
+         246,361 mounted files, 16 Hero characters, full Skink export OK.
+
+Cross-reference / FModel setup notes: https://github.com/BaiNingBing673/silver-palace-keys
+
+Keys are numbers for interoperability research; game assets remain the property of their owners.
+After a major game update, refresh this file from the same community repository.

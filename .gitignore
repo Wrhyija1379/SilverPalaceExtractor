@@ -1,0 +1,16 @@
+# large generated game assets (generate locally — see TUTORIAL.md)
+output/
+showcase/composites/
+
+# build caches
+**/bin/
+**/obj/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# IDE / local
+.vs/
+.idea/
+*.user
+*.swp

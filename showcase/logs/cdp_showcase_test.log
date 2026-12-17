@@ -1,0 +1,156 @@
+{
+  "title": "白银之城 · 角色模型展示",
+  "stats": {
+    "characters": "16",
+    "parts": "81",
+    "textures": "829",
+    "bytes": "1.05 GB",
+    "footnote": "1,544,242 顶点 · 2,126,192 三角面 · 239 个材质 · 81 个 GLB"
+  },
+  "cards": [
+    {
+      "name": "Alf",
+      "href": "viewer.html?c=Alf",
+      "img": "previews/Alf.png"
+    },
+    {
+      "name": "Argos",
+      "href": "viewer.html?c=Argos",
+      "img": "previews/Argos.png"
+    },
+    {
+      "name": "Ashley",
+      "href": "viewer.html?c=Ashley",
+      "img": "previews/Ashley.png"
+    },
+    {
+      "name": "Bentham",
+      "href": "viewer.html?c=Bentham",
+      "img": "previews/Bentham.png"
+    },
+    {
+      "name": "Cynthia",
+      "href": "viewer.html?c=Cynthia",
+      "img": "previews/Cynthia.png"
+    },
+    {
+      "name": "Firtho",
+      "href": "viewer.html?c=Firtho",
+      "img": "previews/Firtho.png"
+    },
+    {
+      "name": "Gratia",
+      "href": "viewer.html?c=Gratia",
+      "img": "previews/Gratia.png"
+    },
+    {
+      "name": "Grimm",
+      "href": "viewer.html?c=Grimm",
+      "img": "previews/Grimm.png"
+    },
+    {
+      "name": "Guna",
+      "href": "viewer.html?c=Guna",
+      "img": "previews/Guna.png"
+    },
+    {
+      "name": "Hugin",
+      "href": "viewer.html?c=Hugin",
+      "img": "previews/Hugin.png"
+    },
+    {
+      "name": "Lisa",
+      "href": "viewer.html?c=Lisa",
+      "img": "previews/Lisa.png"
+    },
+    {
+      "name": "Lorin",
+      "href": "viewer.html?c=Lorin",
+      "img": "previews/Lorin.png"
+    },
+    {
+      "name": "Munin",
+      "href": "viewer.html?c=Munin",
+      "img": "previews/Munin.png"
+    },
+    {
+      "name": "Rex",
+      "href": "viewer.html?c=Rex",
+      "img": "previews/Rex.png"
+    },
+    {
+      "name": "Rosy",
+      "href": "viewer.html?c=Rosy",
+      "img": "previews/Rosy.png"
+    },
+    {
+      "name": "Skink",
+      "href": "viewer.html?c=Skink",
+      "img": "previews/Skink.png"
+    }
+  ],
+  "countText": "16 位角色 · ALL CHARACTERS",
+  "firstCardText": "01 / 16 3D 查看 → Alf → 6 个部件 · 4 角色部件 · 2 武器 Body01 Face01 Hair01 Hat01 +2",
+  "searchSkink": {
+    "visible": [
+      "Skink"
+    ],
+    "count": "显示 1 / 16 位角色",
+    "noResults": true
+  },
+  "searchNoMatch": {
+    "visible": 0,
+    "noResults": false,
+    "galleryHidden": true
+  },
+  "viewer": {
+    "title": "Skink · 角色 3D 查看 — 白银之城",
+    "h1": "Skink",
+    "sub": "角色代号取自游戏资源 · 7 个独立部件 · 117,000 顶点 · 164,301 三角面",
+    "state": {
+      "ready": true,
+      "error": null,
+      "char": "Skink",
+      "part": -1,
+      "src": "composites/Skink.glb"
+    },
+    "partCount": 8,
+    "active": "✦ 全貌预览",
+    "fact": "4 个预览部件 89,154 顶点 124,293 三角面 36.8 MB",
+    "fullname": "Skink · 全貌预览（预览合成）",
+    "stat": "7|164.3k"
+  },
+  "hairView": 2,
+  "switchHair": {
+    "state": {
+      "ready": true,
+      "error": null,
+      "char": "Skink",
+      "part": 2,
+      "src": "../output/Skink/meshes/SK_SkinkDefault_C_Hair01.glb"
+    },
+    "partName": "Hair01 · 角色",
+    "fullname": "SK_SkinkDefault_C_Hair01",
+    "url": "?c=Skink&p=2",
+    "facts": "21,811 顶点 23,955 三角面 502 骨骼 1 材质 2 贴图 4.3 MB"
+  },
+  "munin": {
+    "title": "Munin · 角色 3D 查看 — 白银之城",
+    "state": {
+      "ready": true,
+      "error": null,
+      "char": "Munin",
+      "part": -1,
+      "src": "composites/Munin.glb"
+    },
+    "partCount": 18,
+    "active": "✦ 全貌预览"
+  },
+  "notfound": {
+    "title": "未找到角色 · 白银之城",
+    "h1": "未找到角色",
+    "sub": "没有名为「NopeNoSuch」的角色，请返回全部角色列表。"
+  },
+  "exceptions": [],
+  "consoleErrors": []
+}

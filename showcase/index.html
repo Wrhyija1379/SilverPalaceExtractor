@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>白银之城 · 角色模型展示</title>
+  <meta name="description" content="白银之城 16 位角色的 3D 模型展示：从本机游戏资源提取的原生 GLB 部件，可在浏览器中旋转缩放查看。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23131822'/%3E%3Cpath d='M32 8l6.5 16.5L55 31l-16.5 6.5L32 54l-6.5-16.5L9 31l16.5-6.5z' fill='%23e8c26b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="白银之城 角色模型展示 首页">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>
+        <span class="brand-name">白银之城 · 角色档案</span>
+        <span class="brand-sub">SILVER PALACE — CHARACTER ARCHIVE</span>
+      </span>
+    </a>
+    <nav class="top-nav" aria-label="页面导航">
+      <a href="index.html" class="active">全部角色</a>
+      <a href="#" id="random-nav">随机一位</a>
+      <span class="local-pill">本地离线 · 3D 查看</span>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Silver Palace — Character Archive / 1.0</p>
+        <h1 class="hero-title">白银之城<br><span>角色模型展示</span></h1>
+        <p class="hero-lede">从本机游戏资源里提取的 <strong>16 位角色</strong>。每位角色拆分为可独立查看的原生 GLB 部件——身体、面部、头发、帽子与武器，自带骨架、蒙皮和内嵌贴图。点击任意角色，直接<strong>在浏览器中旋转查看 3D 模型</strong>。</p>
+      </div>
+      <div class="hero-side">
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="n" id="stat-characters">—</div><div class="l">位角色</div></div>
+          <div class="hero-stat"><div class="n" id="stat-parts">—</div><div class="l">个模型部件</div></div>
+          <div class="hero-stat"><div class="n" id="stat-textures">—</div><div class="l">张贴图</div></div>
+          <div class="hero-stat"><div class="n" id="stat-bytes">—</div><div class="l">模型体量</div></div>
+        </div>
+        <p class="hero-footnote" id="hero-footnote">正在读取角色档案…</p>
+      </div>
+    </section>
+
+    <section class="gallery-toolbar" aria-label="角色筛选">
+      <div class="gallery-heading">
+        <h2>全部角色</h2>
+        <span class="count" id="gallery-count">CHARACTERS</span>
+      </div>
+      <div class="search-box">
+        <span class="mag" aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="搜索角色名或部件名…" aria-label="搜索角色名或部件名" autocomplete="off">
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-grid" aria-live="polite"></section>
+
+    <div id="no-results" class="no-results" hidden>
+      <strong>没有找到匹配的角色</strong>
+      换一个关键词试试，例如 Skink、Munin 或 Body。
+    </div>
+
+    <div class="note-strip">
+      <span><b>模型</b> 每个部件都是独立 GLB，含骨架 / 蒙皮 / PBR 近似材质与内嵌贴图。</span>
+      <span><b>查看</b> 详情页可拖动旋转、滚轮缩放、右键平移，并可切换该角色的全部部件。</span>
+      <span><b>隐私</b> 本地静态页面，3D 查看器已随页面打包，不访问外网。</span>
+      <span><b>资源提示</b> Bentham / Guna / Rex 在 1.0.0.31 资源中只有 Body01，没有面部 / 头发网格，因此模型无头部。</span>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>SilverPalaceExtractor · 角色模型展示页面 — 由本机《白银之城》资源提取。非官方工具，与 Silver Studio / Elementa 无关联。</p>
+    <p>素材及角色版权归原权利人所有，本页面仅供个人学习、研究与欣赏；请勿用于商业用途或二次分发。3D 查看由 Google model-viewer（Apache-2.0）提供。</p>
+  </footer>
+
+  <script src="assets/gallery.js"></script>
+</body>
+</html>

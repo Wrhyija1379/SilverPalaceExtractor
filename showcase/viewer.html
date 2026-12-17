@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>角色 3D 查看 · 白银之城</title>
+  <meta name="description" content="白银之城角色模型 3D 查看：在浏览器中旋转缩放查看原生 GLB 部件。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23131822'/%3E%3Cpath d='M32 8l6.5 16.5L55 31l-16.5 6.5L32 54l-6.5-16.5L9 31l16.5-6.5z' fill='%23e8c26b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="viewer-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="白银之城 角色模型展示 首页">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>
+        <span class="brand-name">白银之城 · 角色档案</span>
+        <span class="brand-sub">SILVER PALACE — CHARACTER ARCHIVE</span>
+      </span>
+    </a>
+    <nav class="top-nav" aria-label="页面导航">
+      <a href="index.html">← 全部角色</a>
+      <span class="local-pill">本地离线 · 3D 查看</span>
+    </nav>
+  </header>
+
+  <main class="viewer-wrap">
+    <nav class="crumbs" aria-label="面包屑">
+      <a href="index.html">全部角色</a>
+      <span aria-hidden="true">/</span>
+      <span id="crumb-name">角色</span>
+    </nav>
+
+    <section class="viewer-head">
+      <div>
+        <p class="eyebrow">Character Profile · 3D Model Viewer</p>
+        <h1 class="viewer-title" id="viewer-title">读取中…</h1>
+        <p class="viewer-sub" id="viewer-sub"></p>
+        <p class="viewer-note" id="resource-note" hidden></p>
+      </div>
+      <div class="head-actions">
+        <button class="btn" type="button" id="random-btn">✦ 随机看一位</button>
+        <a class="btn" href="index.html">← 全部角色</a>
+      </div>
+    </section>
+
+    <div class="viewer-layout">
+      <section class="stage" id="stage" aria-label="3D 模型查看区">
+        <model-viewer id="mv" alt="角色 3D 模型" camera-controls auto-rotate auto-rotate-delay="1800"
+                      rotation-per-second="16deg" shadow-intensity="0.8" exposure="1.05"
+                      interaction-prompt="none" touch-action="pan-y"></model-viewer>
+
+        <div class="stage-overlay">
+          <div class="stage-topline">
+            <span class="stage-partname" id="stage-partname">加载中…</span>
+            <div class="stage-hint">拖动旋转 · 滚轮缩放<br>右键拖动平移</div>
+          </div>
+        </div>
+
+        <div class="stage-loader" id="stage-loader">
+          <div class="ring" aria-hidden="true"></div>
+          <span id="loader-text">加载模型中…</span>
+        </div>
+        <div class="stage-error" id="stage-error" hidden></div>
+
+        <div class="stage-bottom">
+          <span class="name-mono" id="stage-fullname">—</span>
+          <button class="reset-btn" type="button" id="reset-btn">重置视角</button>
+        </div>
+      </section>
+
+      <aside class="side" aria-label="角色信息与部件列表">
+        <div class="stat-grid" aria-label="角色数据">
+          <div><div class="v" id="v-stat-parts">—</div><div class="l">部件</div></div>
+          <div><div class="v" id="v-stat-textures">—</div><div class="l">贴图</div></div>
+          <div><div class="v" id="v-stat-materials">—</div><div class="l">材质</div></div>
+          <div><div class="v" id="v-stat-tris">—</div><div class="l">三角面</div></div>
+        </div>
+
+        <section class="panel-card">
+          <h3>部件 · PARTS</h3>
+          <div id="parts-list" class="parts-list" role="group" aria-label="切换角色部件"></div>
+        </section>
+
+        <section class="panel-card part-detail">
+          <h3>当前部件 · PART DETAIL</h3>
+          <div class="fullname" id="detail-fullname">—</div>
+          <div class="factline" id="detail-facts"></div>
+          <div class="detail-actions">
+            <a class="btn primary" id="download-glb" href="#" download>⇩ 下载此 GLB</a>
+          </div>
+          <p class="small" style="color:var(--dim);margin:9px 0 0;line-height:1.7">每个部件都是独立 GLB，自带同一角色的骨架与蒙皮；在 Blender 中导入同一角色的多个部件即可组合。</p>
+        </section>
+      </aside>
+    </div>
+
+    <nav class="adjacent-wrap" aria-label="上下一位角色">
+      <a class="adjacent" id="prev-char" href="index.html">
+        <span aria-hidden="true">←</span>
+        <span><small>上一位</small><span class="adj-name"></span></span>
+      </a>
+      <a class="adjacent next" id="next-char" href="index.html">
+        <span><small>下一位</small><span class="adj-name"></span></span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>SilverPalaceExtractor · 角色模型展示页面 — 由本机《白银之城》资源提取。非官方工具，与 Silver Studio / Elementa 无关联。</p>
+    <p>素材及角色版权归原权利人所有，本页面仅供个人学习、研究与欣赏。3D 查看由 Google model-viewer（Apache-2.0）提供；不支持 WebGL 的设备可回到列表查看 Blender 渲染预览。</p>
+  </footer>
+
+  <script type="module" src="vendor/model-viewer.min.js"></script>
+  <script src="assets/viewer.js"></script>
+</body>
+</html>

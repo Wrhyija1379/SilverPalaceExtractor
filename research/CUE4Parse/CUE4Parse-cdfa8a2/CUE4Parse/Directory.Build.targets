@@ -1,0 +1,15 @@
+<Project>
+  <!-- Workaround for building CUE4Parse on Windows with the .NET 10 SDK in this environment:
+       the generated csc command line exceeds the 32K Win32 limit and the compiler server is
+       unavailable. Move the (very long) source list into a csc response file. -->
+  <ItemGroup>
+    <_SpeSources Include="@(Compile)" />
+    <Compile Remove="@(Compile)" />
+  </ItemGroup>
+  <PropertyGroup>
+    <CompilerResponseFile>$(IntermediateOutputPath)spe-sources.rsp</CompilerResponseFile>
+  </PropertyGroup>
+  <Target Name="SpeWriteSourceRsp" BeforeTargets="CoreCompile">
+    <WriteLinesToFile File="$(IntermediateOutputPath)spe-sources.rsp" Lines="@(_SpeSources->'&quot;%(FullPath)&quot;')" Overwrite="true" />
+  </Target>
+</Project>

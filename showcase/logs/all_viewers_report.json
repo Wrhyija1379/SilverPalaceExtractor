@@ -1,0 +1,360 @@
+{
+  "checkedAt": "2026-12-17T11:21:37.385Z",
+  "okCount": 16,
+  "total": 16,
+  "results": [
+    {
+      "id": "Alf",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Alf",
+        "part": -1,
+        "src": "composites/Alf.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 4 部件",
+      "partCount": 7,
+      "facts": "4 个预览部件 70,787 顶点 95,227 三角面 52.6 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 4820
+    },
+    {
+      "id": "Argos",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Argos",
+        "part": -1,
+        "src": "composites/Argos.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 3 部件",
+      "partCount": 4,
+      "facts": "3 个预览部件 54,037 顶点 72,465 三角面 40.0 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 3271
+    },
+    {
+      "id": "Ashley",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Ashley",
+        "part": -1,
+        "src": "composites/Ashley.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 4 部件",
+      "partCount": 7,
+      "facts": "4 个预览部件 90,215 顶点 124,726 三角面 67.1 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 4072
+    },
+    {
+      "id": "Bentham",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Bentham",
+        "part": -1,
+        "src": "composites/Bentham.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 1 部件",
+      "partCount": 2,
+      "facts": "1 个预览部件 49,714 顶点 74,131 三角面 32.5 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 2426
+    },
+    {
+      "id": "Cynthia",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Cynthia",
+        "part": -1,
+        "src": "composites/Cynthia.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 4 部件",
+      "partCount": 10,
+      "facts": "4 个预览部件 80,415 顶点 109,984 三角面 47.5 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 3899
+    },
+    {
+      "id": "Firtho",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Firtho",
+        "part": -1,
+        "src": "composites/Firtho.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 3 部件",
+      "partCount": 4,
+      "facts": "3 个预览部件 54,553 顶点 72,703 三角面 43.0 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 3475
+    },
+    {
+      "id": "Gratia",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Gratia",
+        "part": -1,
+        "src": "composites/Gratia.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 1 部件",
+      "partCount": 2,
+      "facts": "1 个预览部件 127,757 顶点 193,025 三角面 68.6 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 3482
+    },
+    {
+      "id": "Grimm",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Grimm",
+        "part": -1,
+        "src": "composites/Grimm.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 1 部件",
+      "partCount": 2,
+      "facts": "1 个预览部件 32,989 顶点 50,651 三角面 26.6 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 2545
+    },
+    {
+      "id": "Guna",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Guna",
+        "part": -1,
+        "src": "composites/Guna.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 1 部件",
+      "partCount": 2,
+      "facts": "1 个预览部件 45,114 顶点 67,510 三角面 37.7 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 2623
+    },
+    {
+      "id": "Hugin",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Hugin",
+        "part": -1,
+        "src": "composites/Hugin.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 4 部件",
+      "partCount": 13,
+      "facts": "4 个预览部件 76,874 顶点 114,238 三角面 77.3 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 4044
+    },
+    {
+      "id": "Lisa",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Lisa",
+        "part": -1,
+        "src": "composites/Lisa.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 3 部件",
+      "partCount": 4,
+      "facts": "3 个预览部件 57,145 顶点 79,558 三角面 41.8 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 2610
+    },
+    {
+      "id": "Lorin",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Lorin",
+        "part": -1,
+        "src": "composites/Lorin.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 4 部件",
+      "partCount": 7,
+      "facts": "4 个预览部件 66,369 顶点 83,200 三角面 48.5 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 3896
+    },
+    {
+      "id": "Munin",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Munin",
+        "part": -1,
+        "src": "composites/Munin.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 4 部件",
+      "partCount": 18,
+      "facts": "4 个预览部件 81,933 顶点 111,705 三角面 55.8 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 3968
+    },
+    {
+      "id": "Rex",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Rex",
+        "part": -1,
+        "src": "composites/Rex.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 1 部件",
+      "partCount": 2,
+      "facts": "1 个预览部件 48,965 顶点 75,092 三角面 35.0 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 2407
+    },
+    {
+      "id": "Rosy",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Rosy",
+        "part": -1,
+        "src": "composites/Rosy.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 4 部件",
+      "partCount": 5,
+      "facts": "4 个预览部件 150,453 顶点 183,717 三角面 66.0 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 4177
+    },
+    {
+      "id": "Skink",
+      "ok": true,
+      "error": null,
+      "state": {
+        "ready": true,
+        "error": null,
+        "char": "Skink",
+        "part": -1,
+        "src": "composites/Skink.glb"
+      },
+      "active": "✦ 全貌预览 预览合成 · 4 部件",
+      "partCount": 8,
+      "facts": "4 个预览部件 89,154 顶点 124,293 三角面 36.8 MB",
+      "rect": {
+        "x": 52.5,
+        "y": 315.96875,
+        "w": 843.859375,
+        "h": 748
+      },
+      "ms": 3405
+    }
+  ],
+  "errors": []
+}
